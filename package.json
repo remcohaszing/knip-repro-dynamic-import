@@ -1,0 +1,6 @@
+{
+  "type": "module",
+  "dependencies": {
+    "knip": "5.69.1"
+  }
+}
